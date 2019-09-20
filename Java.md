@@ -17,6 +17,13 @@
         }
         System.out.println(md5code);
 
+        //for (byte a : secretBytes) {
+        //int b = (0x000000ff & a) ;
+        //String str = Integer.toHexString(b);
+	//			str=str.length()>1?str:"0"+str;
+	//			System.out.print(str );
+	//		}
+
 第二种：使用spring自带的DigestUtils实现
 
 DigestUtils.md5DigestAsHex("admin".getBytes())
